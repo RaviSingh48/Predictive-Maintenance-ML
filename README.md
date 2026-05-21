@@ -170,16 +170,12 @@ python train.py
 Run MLflow
 mlflow ui
 
-Open:
 
-http://127.0.0.1:5000
+
 Run Streamlit Dashboard
 streamlit run app/app.py
 
-Open:
 
-http://localhost:8501
-Dashboard Modules
 CSV Upload Panel
 Upload industrial telemetry CSV files
 View uploaded sensor records
