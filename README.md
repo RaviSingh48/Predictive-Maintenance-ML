@@ -4,9 +4,7 @@ A web-based Predictive Maintenance analytics platform designed to process indust
 
 This project was developed as a solution for industrial predictive maintenance and equipment health monitoring use cases commonly found in manufacturing, aerospace, and Industrial IoT environments.
 
-Dashboard link:
 
-http://localhost:8501
 Problem Statement
 
 Modern industrial systems generate massive amounts of sensor telemetry data from machines, turbines, engines, and manufacturing equipment. Traditional reactive maintenance strategies often lead to:
